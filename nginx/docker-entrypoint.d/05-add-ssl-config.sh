@@ -17,8 +17,5 @@ include_certificates_config() {
 # timpul demo-ului toate locatiile unde trebuie modificat pentru un domeniu now. 
 # In productie asta trebuie sa fie automaziata si generica (sa nu depinda de domeniu) 
 
-include_certificates_config "itschool.org.ro"
-include_certificates_config "dev.itschool.org.ro"
-include_certificates_config "stage.itschool.org.ro"
+include_certificates_config "teacherhub.io"
 include_certificates_config "teacherhub.info"
-include_certificates_config "amihai.ro"
