@@ -98,6 +98,14 @@
         group: "{{ ansible_user }}"
         mode: '0644'
 
+    - name: Copiaza nginx teacherhub.info.conf files  
+      copy:
+        src: "../../nginx/conf.d/teacherhub.info.conf"  # cale relativa din ansible/playbooks/
+        dest: "{{ install_dir }}/nginx/conf.d/teacherhub.info.conf"
+        owner: "{{ ansible_user }}"
+        group: "{{ ansible_user }}"
+        mode: '0644'
+
     - name: Copiaza nginx dev.itschool.org.ro.conf files  
       copy:
         src: "../../nginx/conf.d/dev.itschool.org.ro.conf"  # cale relativa din ansible/playbooks/
